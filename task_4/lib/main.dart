@@ -49,7 +49,6 @@ class _HomeScreenState extends State<HomeScreen>
         child: Column(
           children: [
 
-            // 🔵 Progress Indicator
             SizedBox(
               height: 200,
               child: CustomPaint(
@@ -60,7 +59,6 @@ class _HomeScreenState extends State<HomeScreen>
 
             Divider(),
 
-            // ✍️ Signature Pad
             Text("Signature Pad"),
             Container(
               height: 200,
@@ -84,7 +82,6 @@ class _HomeScreenState extends State<HomeScreen>
 
             Divider(),
 
-            // 📊 Bar Chart
             SizedBox(
               height: 200,
               child: CustomPaint(
@@ -95,7 +92,6 @@ class _HomeScreenState extends State<HomeScreen>
 
             Divider(),
 
-            // 🕒 Clock
             SizedBox(
               height: 250,
               child: AspectRatio(
@@ -123,9 +119,6 @@ class _HomeScreenState extends State<HomeScreen>
   }
 }
 
-//////////////////////////////////////////////////////////
-// 🔵 PROGRESS PAINTER
-//////////////////////////////////////////////////////////
 
 class CustomProgressPainter extends CustomPainter {
   final double progress;
@@ -162,10 +155,6 @@ class CustomProgressPainter extends CustomPainter {
   bool shouldRepaint(covariant CustomPainter oldDelegate) => true;
 }
 
-//////////////////////////////////////////////////////////
-// ✍️ SIGNATURE PAINTER
-//////////////////////////////////////////////////////////
-
 class SignaturePainter extends CustomPainter {
   final List<Offset?> points;
 
@@ -190,9 +179,6 @@ class SignaturePainter extends CustomPainter {
   bool shouldRepaint(covariant CustomPainter oldDelegate) => true;
 }
 
-//////////////////////////////////////////////////////////
-// 📊 BAR CHART PAINTER
-//////////////////////////////////////////////////////////
 
 class BarChartPainter extends CustomPainter {
   final List<double> data;
@@ -231,9 +217,6 @@ class BarChartPainter extends CustomPainter {
   bool shouldRepaint(covariant CustomPainter oldDelegate) => true;
 }
 
-//////////////////////////////////////////////////////////
-// 🕒 CLOCK PAINTER
-//////////////////////////////////////////////////////////
 
 class ClockPainter extends CustomPainter {
   final double seconds;
